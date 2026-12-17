@@ -2,7 +2,7 @@
 
 A Power BI dashboard on Zomato listings in Bangalore, with data cleaning in Python (Pandas).
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png.png)
 
 ## Data
 Public Zomato Bangalore dataset: 51,717 raw rows, 41,665 listings after cleaning.
